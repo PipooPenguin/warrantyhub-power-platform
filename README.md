@@ -3,7 +3,11 @@ Dealer & Customer Support Center
 
 WarrantyHub is a Power Platform support application for warranty registration, dealer enquiries and customer issues. It replaces manual ticket tracking with a shared work queue, SLA deadlines and a ticket history.
 
-![WarrantyHub Work Queue showing open tickets, SLA indicators and ticket filters](screenshots/work-queue.png)
+## Demo
+
+[Watch the WarrantyHub walkthrough on YouTube](https://youtu.be/UcKBKxZUd34)
+
+[![WarrantyHub Work Queue — click to watch the demo](screenshots/work-queue.png)](https://youtu.be/UcKBKxZUd34)
 
 ## What it does
 
